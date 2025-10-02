@@ -68,7 +68,6 @@ body {
     font-size: 1rem;
 }
 
-/* Estilo do select */
 .form-group select {
     width: 100%;
     padding: 12px;
@@ -97,9 +96,9 @@ body {
 
 
 button {
-    background-color: #2c1d4a;
+    background-color: #04D361;
     color: white;
-    padding: 12px 20px;
+    padding: 20px 308px;
     border: none;
     border-radius: 8px;
     font-size: 1rem;
@@ -107,5 +106,5 @@ button {
 }
 
 button:hover {
-    background-color: #452d6a;
+    background-color: #ddd;
 }
