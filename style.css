@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ddd;
+}
+
+.topo {
+    background-color: #111;
+    color: white;
+    padding: 60px 0;
+}
+
+.conteudo-topo {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+    text-align: left; 
+}
+
+.conteudo-topo h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.conteudo-topo p {
+    font-size: 1.2rem;
+    color: #00bfff;
+    font-weight: bold;
+}
+
+.box {
+    background: #f9f9f9;
+    max-width: 800px;
+    margin: -40px auto 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.box h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #2c1d4a;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.form-group .help-text {
+    font-weight: normal;
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+/* Estilo do select */
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #555;
+    background-color: #f9f9f9;
+    appearance: none; 
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+
+.form-group {
+    position: relative;
+}
+
+.form-group select {
+    background-image: url("data:image/svg+xml;utf8,<svg fill='%23999' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 20px;
+    padding-right: 40px;
+}
+
+
+button {
+    background-color: #2c1d4a;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #452d6a;
+}

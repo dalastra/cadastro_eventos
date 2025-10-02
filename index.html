@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Cadastro de Eventos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="topo">
+        <div class="conteudo-topo">
+            <h2>Crie e compartilhe<br>seu evento.</h2>
+            <p>O primeiro passo, é preencher esse<br>formulário de inscrição.</p>
+        </div>
+    </div>
+
+    <div class="box">
+        <h3>Informações do Evento</h3>
+        <hr>
+        <form>
+            <div class="form-group">
+                <label for="titulo">Título do evento 
+                    <span class="help-text">(mínimo 8 caracteres)</span>
+                </label>
+                <input type="text" id="titulo" name="titulo">
+            </div>
+
+            <div class="form-group">
+                <label for="link">Link do evento
+                    <span class="help-text">(comece com https://)</span>
+                </label>
+                <input type="url" id="link" name="link" >
+            </div>
+
+            <div class="form-group">
+                <label for="whatsapp">WhatsApp para contato
+                    <span class="help-text">(somente números)</span>
+                </label>
+                <input type="tel" id="whatsapp" name="whatsapp" >
+            </div>
+
+            <div class="form-group">
+                <label for="infoextra">Informações extras</label>
+                <textarea id="infoextra" name="infoextra" rows="4" ></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="categoria">Categoria</label>
+                <select id="categoria" name="categoria">
+                    <option value="" disabled selected>Tipo do evento</option>
+                    <option value="palestra">Palestra</option>
+                    <option value="workshop">Workshop</option>
+                    <option value="curso">Curso</option>
+                    <option value="show">Show</option>
+                    <option value="outro">Outro</option>
+                </select>
+            </div>
+
+
+            <button type="submit">Salvar evento</button>
+        </form>
+    </div>
+</body>
+</html>
