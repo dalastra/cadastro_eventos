@@ -55,9 +55,49 @@
                     <option value="outro">Outro</option>
                 </select>
             </div>
+            <br>
+            <h3>Privacidade</h3>
+            <hr>
+
+            <div class="form-group">
+                <label for="email-admin">E-mail do administrador 
+                    <span class="help-text">(digite um email válido)</span>
+                </label>
+                <input type="email" id="email-admin" name="email-admin">
+            </div>
+
+            <div class="form-group">
+                <label for="senha-participantes">Senha de acesso para os participantes 
+                    <span class="help-text">(mínimo 8 caracteres)</span>
+                </label>
+                <input type="password" id="senha-participantes" name="senha-participantes">
+            </div>
+
+            <div class="form-group checkbox">
+                <input type="checkbox" id="evento-privado" checked>
+                <label for="evento-privado">Evento privado</label>
+            </div>
+
+            <h3>Dia e hora</h3>
+            <hr>
+
+            <div class="form-group horarios">
+                <div>
+                    <label for="data">Data</label>
+                    <input type="date" id="data" name="data">
+                </div>
+                <div>
+                    <label for="inicio">Das</label>
+                    <input type="time" id="inicio" name="inicio" value="19:00">
+                </div>
+                <div>
+                    <label for="fim">Até</label>
+                    <input type="time" id="fim" name="fim" value="20:00">
+                </div>
+            </div>
 
             <center>
-            <button type="submit">Salvar evento</button>
+                <button type="submit">Salvar evento</button>
             </center>
         </form>
     </div>

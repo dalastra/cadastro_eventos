@@ -1,7 +1,7 @@
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #ddd;
+    font-family: "Poppins", sans-serif;
+    background-color: #f9f9fb;
 }
 
 .topo {
@@ -29,18 +29,27 @@ body {
     font-weight: bold;
 }
 
+/* CAIXA PRINCIPAL */
 .box {
-    background: #f9f9f9;
+    background: #fff;
     max-width: 800px;
-    margin: -40px auto 40px auto;
-    padding: 30px;
-    border-radius: 10px;
+    margin: -40px auto 60px auto;
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
 }
 
+/* TÍTULOS DE SEÇÃO */
 .box h3 {
-    font-size: 1.5rem;
-    margin-bottom: 20px;
-    color: #2c1d4a;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    color: #241c44;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e5e5f0;
+    margin-bottom: 25px;
 }
 
 .form-group {
@@ -48,63 +57,84 @@ body {
 }
 
 .form-group label {
-    font-weight: bold;
-    display: block;
-    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+    font-size: 0.95rem;
 }
 
-.form-group .help-text {
+.help-text {
+    font-size: 0.85rem;
+    color: #bbb;
     font-weight: normal;
-    font-size: 0.9rem;
-    color: #777;
+    margin-left: 5px;
 }
 
-.form-group input,
-.form-group textarea {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-    font-size: 1rem;
-}
-
-.form-group select {
+/* CAMPOS DE TEXTO */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="url"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+textarea,
+select {
     width: 100%;
     padding: 12px;
-    border: 1px solid #ddd;
     border-radius: 8px;
-    font-size: 1rem;
-    color: #555;
-    background-color: #f9f9f9;
-    appearance: none; 
-    -webkit-appearance: none;
-    -moz-appearance: none;
+    border: 1px solid #e0e0eb;
+    font-size: 0.95rem;
+    background-color: #fff;
+    color: #333;
+    outline: none;
+    transition: all 0.3s ease;
 }
 
-
-.form-group {
-    position: relative;
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #6b5af9;
+    box-shadow: 0 0 0 2px rgba(107, 90, 249, 0.2);
 }
 
-.form-group select {
-    background-image: url("data:image/svg+xml;utf8,<svg fill='%23999' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
-    background-repeat: no-repeat;
-    background-position: right 12px center;
-    background-size: 20px;
-    padding-right: 40px;
+/* CHECKBOX */
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
+.checkbox input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: #6b5af9;
+}
 
+/* GRUPO DE HORÁRIOS */
+.horarios {
+    display: flex;
+    gap: 40px;
+}
+
+.horarios div {
+    flex: 1;
+}
+
+/* BOTÃO */
 button {
-    background-color: #04D361;
+    background-color: #04d361;
     color: white;
-    padding: 20px 308px;
+    padding: 18px 0;
+    width: 100%;
     border: none;
     border-radius: 8px;
     font-size: 1rem;
+    font-weight: 500;
     cursor: pointer;
+    margin-top: 30px;
+    transition: 0.3s ease;
 }
 
 button:hover {
-    background-color: #ddd;
+    background-color: #03b855;
 }
